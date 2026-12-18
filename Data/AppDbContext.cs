@@ -9,7 +9,7 @@ public class AppDbContext : DbContext
     public DbSet<Student> Students => Set<Student>();
     public DbSet<Room> Rooms => Set<Room>();
     public DbSet<Accommodation> Accommodations => Set<Accommodation>();
-    public DbSet<Application> Applications => Set<Application>();
+    public DbSet<CollegeDormitory.Models.Application> Applications { get; set; 
 
     protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
     {
